@@ -1,0 +1,13 @@
+.app-wrapper {
+  max-width: 760px;
+}
+
+.answer-button {
+  white-space: normal;
+}
+
+.simple-card,
+.question-list .card {
+  border: 1px solid #d9d9d9;
+  box-shadow: none;
+}
